@@ -214,6 +214,7 @@ Including search engine, web browser:
 - [CodeRabbit](https://coderabbit.ai/): CodeRabbit is an innovative AI code review platform that streamlines and enhances the development process.
 - [Cursor](https://www.cursor.com/): The AI Code Editor.
 - [Melty](https://github.com/meltylabs/melty): Melty is the first AI code editor that's aware of what you're doing from the terminal to GitHub, and collaborates with you to write production-ready code.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 🧠 AI Agent
 - [AgentGPT](https://agentgpt.reworkd.ai/): Assemble, configure, and deploy autonomous AI Agents in your browser.
